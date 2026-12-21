@@ -21,7 +21,31 @@ class Anaylzer:
             {
                 "role": "system",
                 "content": "Classify the sentiment of the text as positive, negative or neutral",
-            }
+            },
+            {
+                "role": "user",
+                "content": "I absolutely loved this restaurant!",
+            },
+            {
+                "role": "assistant",
+                "content": "sentiment: positive",
+            },
+            {
+                "role": "user",
+                "content": "The waiting time was way too long",
+            },
+            {
+                "role": "assistant",
+                "content": "sentiment: negative",
+            },
+            {
+                "role": "user",
+                "content": "It was an average experience, nothing special",
+            },
+            {
+                "role": "assistant",
+                "content": "sentiment: neutral",
+            },
         ]
 
     def sentiment_analysis(self, text):
